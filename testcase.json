@@ -1,0 +1,38 @@
+[
+  {
+    "id": "TC-LOGIN-001",
+    "description": "Verifikasi login berhasil dengan kredensial yang valid",
+    "pre-condition": "Apliksi sudah ter-instal dan sudah berada di screen login",
+    "test-steps": [
+      "Buka aplikasi",
+      "Masukkan username pada field username",
+      "Masukkan password pada field password",
+      "Tekan tombol LOGIN"
+    ],
+    "test-data": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "expected": "Pengguna berhasil login dan di arahkan ke screen inventori",
+    "priority": "high",
+    "isPositive": true 
+  },
+  {
+    "id": "TC-LOGIN-002",
+    "description": "Verifikasi error message ketika pengguna locked out user login",
+    "pre-condition": "Apliksi sudah ter-instal dan sudah berada di screen login",
+    "test-steps": [
+      "Buka aplikasi",
+      "Masukkan username pada field username",
+      "Masukkan password pada field password",
+      "Tekan tombol LOGIN"
+    ],
+    "test-data": {
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    },
+    "expected": "Muncul pesan error: Sorry, this user has been locked out",
+    "priority": "high",
+    "isPositive": false 
+  }
+]
